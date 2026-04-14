@@ -33,6 +33,12 @@
   ],
   "scripts": {
     "example": "bun --cwd example run start",
+    "example:android": "bun --cwd example run android",
+    "example:ios": "bun --cwd example run ios",
+    "example:web": "bun --cwd example run web",
+    "example:build:web": "bun --cwd example run build:web",
+    "example:prebuild:android": "bun --cwd example run prebuild:android",
+    "example:prebuild:ios": "bun --cwd example run prebuild:ios",
     "clean": "del-cli lib",
     "prepare": "bob build",
     "typecheck": "tsc",
